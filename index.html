@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Armá tu PC ideal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Armá tu PC ideal</h1>
+        <p>
+          Completá tus necesidades y te sugerimos una configuración base según tu presupuesto,
+          objetivo y programas que usás.
+        </p>
+      </header>
+
+      <section class="card">
+        <form id="pc-form">
+          <label for="budget">Presupuesto (USD)</label>
+          <input id="budget" name="budget" type="number" min="300" step="50" placeholder="Ej: 1200" required />
+
+          <label for="goal">Objetivo principal</label>
+          <select id="goal" name="goal" required>
+            <option value="">Seleccioná una opción</option>
+            <option value="gaming">Gaming</option>
+            <option value="editing">Edición de video/foto</option>
+            <option value="streaming">Streaming + gaming</option>
+            <option value="office">Ofimática / estudio</option>
+            <option value="dev">Programación</option>
+          </select>
+
+          <fieldset>
+            <legend>Programas que vas a usar</legend>
+            <div class="checkbox-grid">
+              <label><input type="checkbox" name="apps" value="chrome" /> Chrome (muchas pestañas)</label>
+              <label><input type="checkbox" name="apps" value="office" /> Office / Google Docs</label>
+              <label><input type="checkbox" name="apps" value="vscode" /> VS Code / IDE</label>
+              <label><input type="checkbox" name="apps" value="premiere" /> Premiere / DaVinci</label>
+              <label><input type="checkbox" name="apps" value="photoshop" /> Photoshop / Lightroom</label>
+              <label><input type="checkbox" name="apps" value="blender" /> Blender / 3D</label>
+              <label><input type="checkbox" name="apps" value="obs" /> OBS / Streaming</label>
+              <label><input type="checkbox" name="apps" value="discord" /> Discord</label>
+              <label><input type="checkbox" name="apps" value="autocad" /> AutoCAD</label>
+            </div>
+          </fieldset>
+
+          <button type="submit">Recomendar configuración</button>
+        </form>
+      </section>
+
+      <section id="result" class="card hidden" aria-live="polite"></section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
