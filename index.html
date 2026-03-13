@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PC Builder Pro | Armá tu PC ideal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-glow bg-glow-a"></div>
+    <div class="bg-glow bg-glow-b"></div>
+
+    <main class="container">
+      <header class="hero card">
+        <p class="badge">PC BUILDER PRO</p>
+        <h1>Armá tu PC ideal con una recomendación inteligente</h1>
+        <p class="subtitle">
+          Elegí presupuesto, objetivo y software. Te devolvemos una configuración base profesional
+          usando únicamente productos y precios publicados en lagustore.com.ar.
+        </p>
+      </header>
+
+      <section class="card form-card">
+        <form id="pc-form">
+          <div class="field-grid">
+            <div class="field">
+              <label for="budget">Presupuesto (USD)</label>
+              <input id="budget" name="budget" type="number" min="300" step="50" placeholder="Ej: 1200" required />
+            </div>
+
+            <div class="field">
+              <label for="goal">Objetivo principal</label>
+              <select id="goal" name="goal" required>
+                <option value="">Seleccioná una opción</option>
+                <option value="gaming">Gaming</option>
+                <option value="editing">Edición de video/foto</option>
+                <option value="streaming">Streaming + gaming</option>
+                <option value="office">Ofimática / estudio</option>
+                <option value="dev">Programación</option>
+              </select>
+            </div>
+          </div>
+
+          <fieldset>
+            <legend>Programas que vas a usar</legend>
+            <div class="checkbox-grid">
+              <label><input type="checkbox" name="apps" value="chrome" /> Chrome (muchas pestañas)</label>
+              <label><input type="checkbox" name="apps" value="office" /> Office / Google Docs</label>
+              <label><input type="checkbox" name="apps" value="vscode" /> VS Code / IDE</label>
+              <label><input type="checkbox" name="apps" value="premiere" /> Premiere / DaVinci</label>
+              <label><input type="checkbox" name="apps" value="photoshop" /> Photoshop / Lightroom</label>
+              <label><input type="checkbox" name="apps" value="blender" /> Blender / 3D</label>
+              <label><input type="checkbox" name="apps" value="obs" /> OBS / Streaming</label>
+              <label><input type="checkbox" name="apps" value="discord" /> Discord</label>
+              <label><input type="checkbox" name="apps" value="autocad" /> AutoCAD</label>
+            </div>
+          </fieldset>
+
+          <button type="submit">Generar recomendación</button>
+        </form>
+      </section>
+
+      <section id="result" class="card hidden" aria-live="polite"></section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
